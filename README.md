@@ -1,16 +1,49 @@
-## Hi there 👋
+# 👋 Hola, soy Pablo
 
-<!--
-**prosales-39/prosales-39** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+💻 Estudiante de Ingeniería de Sistemas  
+📍 Bogotá, Colombia  
+🎓 Universidad Nacional de Colombia  
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 👨‍💻 About me
+
+Soy estudiante de ingeniería de sistemas interesado en:
+
+- programación
+- ciencia de datos
+- matemáticas
+- física
+
+Siempre estoy aprendiendo nuevas tecnologías.
+
+---
+
+## 🚀 Tecnologías
+
+<p>
+<img src="https://skillicons.dev/icons?i=python,cpp,java,html,css,js,linux,vscode" />
+</p>
+
+---
+
+## 🎯 Hobbies
+
+- 📚 Leer
+- 🎮 Videojuegos
+- 🎵 Música
+- ✏️ Dibujar
+
+---
+
+## 🎓 Educación
+
+**Universidad Nacional de Colombia**  
+Ingeniería de Sistemas
+
+---
+
+## 🌎 Lenguajes
+
+- Español 🇪🇸
+- Inglés 🇬🇧
